@@ -1,5 +1,5 @@
 
-requests == 
+requests ==
 2.34.2
-streamlit == 
+streamlit ==
 1.64.0
